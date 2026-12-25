@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aplikasi Cuaca</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Aplikasi Cuaca</h1>
+
+    <form id="form-cari">
+      <label for="input-kota">Nama kota</label>
+      <div class="baris-cari">
+        <input id="input-kota" type="search" placeholder="Contoh: Bandung" autocomplete="off" required>
+        <button type="submit">Cari</button>
+      </div>
+    </form>
+
+    <p id="status" role="status"></p>
+
+    <div id="hasil" hidden>
+      <section class="sekarang">
+        <h2 id="lokasi"></h2>
+        <div class="utama">
+          <span id="ikon" aria-hidden="true"></span>
+          <span id="suhu"></span>
+        </div>
+        <p id="kondisi"></p>
+        <dl>
+          <div><dt>Terasa seperti</dt><dd id="terasa"></dd></div>
+          <div><dt>Kelembapan</dt><dd id="kelembapan"></dd></div>
+          <div><dt>Angin</dt><dd id="angin"></dd></div>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Prakiraan 7 hari</h2>
+        <ul id="prakiraan"></ul>
+      </section>
+    </div>
+
+    <footer>Data cuaca dari <a href="https://open-meteo.com/">Open-Meteo</a></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
